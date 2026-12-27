@@ -6,9 +6,13 @@ Zwei kleine Ragdoll-Katzen, die auf der Windows-Taskleiste leben. Sie laufen her
 
 ![Die zwei Katzen geben sich Köpfchen, putzen sich, raufen und schlafen nebeneinander](docs/vorschau.gif)
 
+### [⬇️ Ragdoll-Katze.exe herunterladen](https://github.com/DZElement/ragdoll-katze/releases/latest/download/Ragdoll-Katze.exe)
+
+Für Windows 10 und 11, etwa 39 MB, ohne Installation.
+
 ## Loslegen
 
-1. `Ragdoll-Katze.exe` unter **Releases** herunterladen oder [selbst bauen](#selbst-bauen).
+1. [Ragdoll-Katze.exe](https://github.com/DZElement/ragdoll-katze/releases/latest/download/Ragdoll-Katze.exe) herunterladen oder [selbst bauen](#selbst-bauen).
 2. Doppelklick, fertig. Es wird nichts installiert.
 
 Windows warnt beim ersten Start wahrscheinlich, weil das Programm nicht signiert ist: „Weitere Informationen“ und dann „Trotzdem ausführen“. Wer der Datei nicht traut, baut sie selbst aus dem Quellcode.
