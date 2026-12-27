@@ -127,6 +127,8 @@ They bump heads, groom each other, scuffle, play tag, sneak up on each other, ea
 |---|---|
 | Leckerli geben | Give a treat |
 | Napf füllen | Fill the bowl |
+| Wollknäuel holen / wegräumen | Get / put away the ball of yarn |
+| Laserpointer an / aus | Laser pointer on / off |
 | Herrufen | Call over |
 | Pfötchen geben | Give paw |
 | Bauch zeigen | Show belly |
