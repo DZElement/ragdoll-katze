@@ -1,0 +1,27 @@
+# Baut die exe und legt ein Release an, sobald in VERSION eine neue Nummer steht.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Bauen
+        shell: powershell
+        run: .\build.ps1
+      - name: Release anlegen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="$(tr -d '[:space:]' < VERSION)"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "v$v gibt es schon"; exit 0; fi
+          gh release create "v$v" dist/Ragdoll-Katze.exe --target "$GITHUB_SHA" --title "Ragdoll-Katze $v" \
+            --notes "Ragdoll-Katze.exe herunterladen und doppelklicken. / Download Ragdoll-Katze.exe and double-click it. Windows 10 / 11, 64 Bit."
