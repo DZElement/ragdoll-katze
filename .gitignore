@@ -1,0 +1,8 @@
+dist/
+obj/
+__pycache__/
+*.pyc
+venv/
+tools/prev/
+tools/sheet*.jpg
+katze-einstellungen.txt
